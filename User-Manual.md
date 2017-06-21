@@ -74,8 +74,4 @@ module load anaconda/2
 
 ```
 module load anaconda/2
-
-
-```
-
 ```
