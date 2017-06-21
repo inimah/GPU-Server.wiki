@@ -21,6 +21,7 @@
 2. For anaconda2
 
 Default installation of anaconda2 has already included:
+- IPython 5.3.0
 - numpy 1.12.1
 - scipy 0.19.0
 - pandas 0.20.1
