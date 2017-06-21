@@ -1,8 +1,8 @@
 ## Packages:
 
 * [miniconda2](https://github.com/inimah/GPU-Server/blob/master/install/miniconda.md) - not yet finalized
-* anaconda2
-* keras
+* anaconda2 - python interpreter clashed with tensorflow (while IPython works with it)
+* keras - can be found under default python and anaconda2 environment
 * [tensorflow](https://github.com/inimah/GPU-Server/blob/master/install/tensorflow.md)
 * theano
 
