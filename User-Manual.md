@@ -1,3 +1,5 @@
+*) note, this gpu-server has no internet connection, so you may only be able to download things in portal and send through winscp (available on your gateway-c4r resources)
+
 ## Account
 Your account should be available as follows:
 user@c4r-gpu1 via putty or Remote Desktop GPU1 (please also ask Rob, if you could not find this on your page) on https://gateway-c4r/RDWeb
@@ -32,4 +34,14 @@ module command is not found
 * source to binary file of module - and add it to your ~\.bashrc if necessary
 ```
 source \etc\profile.d\modules.sh
+```
+
+* Listing module you use
+```
+module list
+```
+* and it should produce list:
+```
+Currently Loaded Modulefiles:
+  1) null                   2) miniconda/2(default)   3) git/2.7.4(default)
 ```
