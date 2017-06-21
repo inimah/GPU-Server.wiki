@@ -1,6 +1,7 @@
 ## Packages:
 
 * [miniconda](https://github.com/inimah/GPU-Server/blob/master/install/miniconda.md)
+* anaconda
 * keras
 * tensorflow
 * theano
