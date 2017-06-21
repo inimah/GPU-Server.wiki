@@ -32,5 +32,6 @@ Default installation of anaconda2 has already included:
 
 Additional library installation:
 - nltk
+- nltk_data (\opt\data)
 - gensim
 
