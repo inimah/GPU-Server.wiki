@@ -1,6 +1,6 @@
 ## Packages:
 
-* [miniconda2](https://github.com/inimah/GPU-Server/blob/master/install/miniconda.md)
+* [miniconda2](https://github.com/inimah/GPU-Server/blob/master/install/miniconda.md) - not yet finalized
 * anaconda2
 * keras
 * [tensorflow](https://github.com/inimah/GPU-Server/blob/master/install/tensorflow.md)
