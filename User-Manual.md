@@ -49,7 +49,7 @@ Currently Loaded Modulefiles:
 ```
 
 ## Text editor
-We are in linux era, so vim terminal (vi command) and nano command is our default editor in this server. 
+Vim terminal (vi command) and nano command are our default editors in this server. 
 If you need high-level (or low-level) IDE --the manual installation almost made me given up, but anyhow-- , you can just type on your terminal:.
 ```
 module load sublime/3
