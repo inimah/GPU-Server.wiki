@@ -19,4 +19,14 @@
 1. For miniconda2
 
 2. For anaconda2
+Default installation of anaconda2 has already included:
+- numpy 1.12.1
+- scipy 0.19.0
+- pandas 0.20.1
+- matplotlib 2.0.2
+- sklearn 0.18.1
+- h5py 2.7.0
+Additional library installation:
+- nltk
+- gensim
 
