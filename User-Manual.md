@@ -69,6 +69,7 @@ emacs
 ```
 module load anaconda/2
 ```
+
 ## Using Tensorflow
 * Load miniconda module and activate tensorflow environment
 
