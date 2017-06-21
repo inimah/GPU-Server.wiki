@@ -65,13 +65,14 @@ emacs
 ```
 
 ## Using Python
-* We suggest you choose miniconda or anaconda package here
+* Depends on your choice, the ones that have been tested on code is either default python or anaconda2
+
 ```
 module load anaconda/2
 ```
 
 ## Using Tensorflow
-* Load miniconda module and activate tensorflow environment
+* With anaconda2
 
 ```
 module load anaconda/2
