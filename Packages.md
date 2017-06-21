@@ -3,7 +3,7 @@
 * [miniconda2](https://github.com/inimah/GPU-Server/blob/master/install/miniconda.md)
 * anaconda2
 * keras
-* tensorflow
+* [tensorflow](https://github.com/inimah/GPU-Server/blob/master/install/tensorflow.md)
 * theano
 
 ## Tools:
