@@ -47,3 +47,18 @@ module list
 Currently Loaded Modulefiles:
   1) null                   2) miniconda/2(default)   3) git/2.7.4(default)
 ```
+
+* Text editor
+vim terminal (vi command) and nano command is our default editor in this server. If you need high-level (or low-level) IDE -it was painfully installed in server, Horay- , you can just type on your terminal:.
+```
+module load sublime/3
+sublime
+```
+or 
+```
+gedit
+```
+or
+```
+emacs
+```
