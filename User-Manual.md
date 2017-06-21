@@ -67,17 +67,15 @@ emacs
 ## Using Python
 * We suggest you choose miniconda or anaconda package here
 ```
-module load miniconda/2
+module load anaconda/2
 ```
 ## Using Tensorflow
 * Load miniconda module and activate tensorflow environment
 
 ```
-module load miniconda/2
-source activate tfenv
+module load anaconda/2
+
 
 ```
-* And deactivate it after you are done
-```
-source deactivate tfenv
+
 ```
