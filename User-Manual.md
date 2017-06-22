@@ -71,9 +71,3 @@ emacs
 module load anaconda/2
 ```
 
-## Using Tensorflow
-* With anaconda2
-
-```
-module load anaconda/2
-```
